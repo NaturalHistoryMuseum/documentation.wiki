@@ -56,3 +56,5 @@ When you are happy with your changes - and only if all tests pass on Travis and 
     git checkout master
     git pull
     ```
+
+TODO Changelogs, releasing, tagging.
